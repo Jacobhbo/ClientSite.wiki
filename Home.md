@@ -5,14 +5,53 @@
 Bootstrap framework, samt programmering af webapplikationer med JavaScript
 og jQuery, hvor målet er kommunikation med et backend Web API.
 
-HTML: <!DOCTPYE html> deklarationen fortæller browseren, at dokumentet er en HTML5-fil.
+```
+HTML:
+      <!DOCTPYE html> deklarationen fortæller browseren, at dokumentet er en HTML5-fil.
+      
+      <html> elementet definerer rod-elementet for hele websiden
 
-CSS:
+      <head> elementet indeholder metadata om dokumentet, såsom tegnsæt, titel og tilknyttede CSS-stilsarter-
 
+      <title> elementet angiver titlen på websiden, der vises i browserens titellinje.
+
+      <style> elementet indeholder CSS-stilarter, der gælder for dokumentet.
+
+      <body> elementet indeholder indholdet på websiden.
+
+      Overskrifter defineres med <h1> , <h2> , <h3>
+
+      <header> og <footer>-elementerne repræsenterer hhv. websidens top- og bundsektioner.
+
+      
+```
+
+
+```
+CSS: 
+
+Box Model: 
+Width = Bredden på boxen på en webside. 
+height = Højden på boxen på en webside.
+Border = Tilføje en kantlinje rundt om et HTML-element. Fx 15px solid green;
+Padding = Tilføjer plads inde i elementet. Fx 10px padding ville skabe et tomt rum inde i boxen og ud til kantlinjen på alle sider.
+Margin = Giver afstanden mellem et element og dets omgivelser. fX 20px margin ville skabe et tomt rum på 20 pixels omkring boxen på alle sider
+
+
+
+```
+
+```
 Bootstrap framework:
 
+
+```
+
+```
 Webapp med java, jQuery og backend Web API:
 
+
+```
 
 
 2. Eleven kan forklare Client-Server modellen, herunder HTTP-protokollen.
