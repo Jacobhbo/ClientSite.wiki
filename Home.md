@@ -37,6 +37,9 @@ Border = Tilføje en kantlinje rundt om et HTML-element. Fx 15px solid green;
 Padding = Tilføjer plads inde i elementet. Fx 10px padding ville skabe et tomt rum inde i boxen og ud til kantlinjen på alle sider.
 Margin = Giver afstanden mellem et element og dets omgivelser. fX 20px margin ville skabe et tomt rum på 20 pixels omkring boxen på alle sider
 
+CSS Colors:
+background-color: blue; = baggrundsfarven inde i et element eller hele websiden.
+color: blue; = definere farven på teksten inde i et html-element.
 
 
 ```
