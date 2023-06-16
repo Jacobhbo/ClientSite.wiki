@@ -44,9 +44,17 @@ color: blue; = definere farven på teksten inde i et html-element.
 
 ```
 
+
 ```
 Bootstrap framework:
 
+Bootstrap er et populært open-source-framework til webudvikling, der hjælper med at opbygge responsiv og moderne websider og applikationer.
+
+Responsivt design: Bootstrap er bygget med fokus på responsivt webdesign, hvilket betyder, at websider automatisk tilpasser sig forskellige skærmstørrelser og enheder. 
+
+Grid-System: Bootstrap leveres med et fleksibelt og responsivt grid-system, der gør det nemt at opbygge layouts med rækker og kolonner.
+
+Komponenter: Bootstrap indeholder en omfattende samling af genanvendelige komponenter som knapper, navigationsmenuer, formularer, bokse, ikoner og meget mere.
 
 ```
 
@@ -54,13 +62,20 @@ Bootstrap framework:
 Webapp med java, jQuery og backend Web API:
 
 
+Når du programmerer en webapplikation med JavaScript og jQuery, der skal kommunikere med et backend Web API, 
+er målet at opbygge en dynamisk og interaktiv brugergrænseflade, der kan hente og sende data tilbage til backend'en.
+
+1. Du starter med at opbygge HTML-strukturen for dine websider og bruge CSS til at style dem.
 ```
 
-
+```
 2. Eleven kan forklare Client-Server modellen, herunder HTTP-protokollen.
 
-Client-Server modellen:
+Client-Server modellen: Client-Server-modellen er en måde at organisere netværkskommunikation på, 
+hvor en klientenhed anmoder om tjenester eller ressourcer fra en serverenhed. 
 
+
+```
 
 3. Eleven kan anvende grundlæggende HTML struktur og semantik.
 
