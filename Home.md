@@ -68,14 +68,18 @@ er målet at opbygge en dynamisk og interaktiv brugergrænseflade, der kan hente
 1. Du starter med at opbygge HTML-strukturen for dine websider og bruge CSS til at style dem.
 ```
 
-```
 2. Eleven kan forklare Client-Server modellen, herunder HTTP-protokollen.
 
+```
 Client-Server modellen: Client-Server-modellen er en måde at organisere netværkskommunikation på, 
 hvor en klientenhed anmoder om tjenester eller ressourcer fra en serverenhed. 
 
+HTTP-protokollen er en protokol der anvendes til at sende og modtage data mellem klienter og servere på internettet. Det er grundlaget for kommunikationen mellem webapplikationer.
 
 ```
+
+
+
 
 3. Eleven kan anvende grundlæggende HTML struktur og semantik.
 
