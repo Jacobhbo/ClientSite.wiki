@@ -76,12 +76,23 @@ hvor en klientenhed anmoder om tjenester eller ressourcer fra en serverenhed.
 
 HTTP-protokollen er en protokol der anvendes til at sende og modtage data mellem klienter og servere på internettet. Det er grundlaget for kommunikationen mellem webapplikationer.
 
+Anmodninger (Requests):
+En HTTP-anmodning er en besked, der sendes fra en klient til en server for at anmode om en bestemt handling eller en ressource.
+
+Svar (Responses):
+Når serveren modtager en HTTP-anmodning, behandler den anmodningen og sender et HTTP-svar tilbage til klienten.
 ```
 
 
 
 
 3. Eleven kan anvende grundlæggende HTML struktur og semantik.
+```
+HTML-dokumentstruktur: Eleven skal oprette et gyldigt HTML-dokument ved at inkludere de nødvendige tags som <!DOCTYPE html>, <html>, <head> og <body>. Dette er den grundlæggende struktur for enhver HTML-side.
+
+
+
+```
 
 
 4. Eleven kan anvende lister, links, billeder samt tabeller.
